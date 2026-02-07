@@ -1,0 +1,40 @@
+LSTM Next Word Prediction Results
+========================================
+
+Training Metrics:
+Final Training Loss: 4.6175
+Final Validation Loss: 5.3298
+Train Perplexity: 101.2384
+Validation Perplexity: 206.3871
+
+Sample Prediction:
+--------------------
+the meaning of life was her to the first lady catherine and unpleasant to
+
+
+Observation    
+The model converged early due to early stopping, indicating 
+further training would not improve generalization.
+Despite hyperparameter tuning and regularization,
+validation loss stabilized around 5.36, acceptable for a baseline next-word prediction model.
+
+Finalized Model Parameters:
+Vocabulary size        : 3000
+Context length         : 30
+Embedding dimension    : 100
+LSTM units             : 128
+SpatialDropout1D       : 0.3
+LSTM dropout           : 0.3
+Recurrent dropout      : 0.3
+Optimizer              : Adam
+Learning rate          : 0.0005
+Gradient clipping      : clipnorm=1.0
+Loss                   : sparse_categorical_crossentropy
+Batch size             : 64
+Epochs                 : 20 (EarlyStopping stops ~6–10)
+EarlyStopping patience : 3
+
+# Conclusion
+Temperature-based sampling was used during inference. <OOV> probabilities were masked.
+The generated text shows the LSTM learned contextual dependencies,
+but semantically inconsistent text is expected for word-level LSTMs on limited data.

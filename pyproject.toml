@@ -1,0 +1,24 @@
+[project]
+name = "lstm-project"
+version = "0.1.0"
+description = "Word-level next-word prediction using an LSTM."
+readme = "README.md"
+requires-python = ">=3.9,<=3.14"
+dependencies = [
+    "gensim>=4.4.0",
+    "ipykernel>=6.31.0",
+    "jupyter-client>=8.6.3",
+    "keras>=3.10.0",
+    "matplotlib>=3.9.4",
+    "nltk>=3.9.2",
+    "notebook>=7.5.2",
+    "numpy>=2.0.2",
+    "pandas>=2.3.3",
+    "python-dateutil>=2.9.0.post0",
+    "pyzmq>=27.1.0",
+    "regex>=2025.11.3",
+    "scikit-learn>=1.6.1",
+    "spacy>=3.8.11",
+    "tqdm>=4.67.1",
+    "tensorflow>=2.20.0",
+]
